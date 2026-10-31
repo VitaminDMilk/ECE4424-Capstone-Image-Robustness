@@ -1,0 +1,81 @@
+model,corruption,severity,predicted_digit,count
+HOG + linear SVM,blur,3,0,40
+HOG + linear SVM,blur,3,1,237
+HOG + linear SVM,blur,3,2,3
+HOG + linear SVM,blur,3,3,0
+HOG + linear SVM,blur,3,4,6
+HOG + linear SVM,blur,3,5,15
+HOG + linear SVM,blur,3,6,18
+HOG + linear SVM,blur,3,7,16
+HOG + linear SVM,blur,3,8,10
+HOG + linear SVM,blur,3,9,15
+Pixel RBF SVM,blur,3,0,0
+Pixel RBF SVM,blur,3,1,0
+Pixel RBF SVM,blur,3,2,0
+Pixel RBF SVM,blur,3,3,0
+Pixel RBF SVM,blur,3,4,360
+Pixel RBF SVM,blur,3,5,0
+Pixel RBF SVM,blur,3,6,0
+Pixel RBF SVM,blur,3,7,0
+Pixel RBF SVM,blur,3,8,0
+Pixel RBF SVM,blur,3,9,0
+Tiny CNN,blur,3,0,21
+Tiny CNN,blur,3,1,24
+Tiny CNN,blur,3,2,42
+Tiny CNN,blur,3,3,38
+Tiny CNN,blur,3,4,41
+Tiny CNN,blur,3,5,25
+Tiny CNN,blur,3,6,39
+Tiny CNN,blur,3,7,31
+Tiny CNN,blur,3,8,71
+Tiny CNN,blur,3,9,28
+Pixel SVM (raw),blur,3,0,8
+Pixel SVM (raw),blur,3,1,4
+Pixel SVM (raw),blur,3,2,31
+Pixel SVM (raw),blur,3,3,35
+Pixel SVM (raw),blur,3,4,30
+Pixel SVM (raw),blur,3,5,4
+Pixel SVM (raw),blur,3,6,25
+Pixel SVM (raw),blur,3,7,30
+Pixel SVM (raw),blur,3,8,160
+Pixel SVM (raw),blur,3,9,33
+HOG + linear SVM,noise,3,0,6
+HOG + linear SVM,noise,3,1,0
+HOG + linear SVM,noise,3,2,38
+HOG + linear SVM,noise,3,3,24
+HOG + linear SVM,noise,3,4,140
+HOG + linear SVM,noise,3,5,59
+HOG + linear SVM,noise,3,6,5
+HOG + linear SVM,noise,3,7,26
+HOG + linear SVM,noise,3,8,58
+HOG + linear SVM,noise,3,9,4
+Pixel RBF SVM,noise,3,0,0
+Pixel RBF SVM,noise,3,1,0
+Pixel RBF SVM,noise,3,2,0
+Pixel RBF SVM,noise,3,3,0
+Pixel RBF SVM,noise,3,4,359
+Pixel RBF SVM,noise,3,5,0
+Pixel RBF SVM,noise,3,6,0
+Pixel RBF SVM,noise,3,7,0
+Pixel RBF SVM,noise,3,8,1
+Pixel RBF SVM,noise,3,9,0
+Tiny CNN,noise,3,0,33
+Tiny CNN,noise,3,1,15
+Tiny CNN,noise,3,2,46
+Tiny CNN,noise,3,3,42
+Tiny CNN,noise,3,4,42
+Tiny CNN,noise,3,5,44
+Tiny CNN,noise,3,6,39
+Tiny CNN,noise,3,7,35
+Tiny CNN,noise,3,8,32
+Tiny CNN,noise,3,9,32
+Pixel SVM (raw),noise,3,0,35
+Pixel SVM (raw),noise,3,1,32
+Pixel SVM (raw),noise,3,2,37
+Pixel SVM (raw),noise,3,3,34
+Pixel SVM (raw),noise,3,4,39
+Pixel SVM (raw),noise,3,5,39
+Pixel SVM (raw),noise,3,6,33
+Pixel SVM (raw),noise,3,7,33
+Pixel SVM (raw),noise,3,8,39
+Pixel SVM (raw),noise,3,9,39

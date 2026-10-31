@@ -1,0 +1,47 @@
+{
+  "dataset": "scikit-learn load_digits (UCI Optical Recognition of Handwritten Digits subset)",
+  "all_samples": 1797,
+  "train_samples": 1437,
+  "test_samples": 360,
+  "split": "stratified random 80/20",
+  "random_seed": 4424,
+  "train_condition": "clean only",
+  "image_shape": [
+    8,
+    8
+  ],
+  "model_names": [
+    "HOG + linear SVM",
+    "Pixel RBF SVM",
+    "Tiny CNN",
+    "Pixel SVM (raw)"
+  ],
+  "corruptions": {
+    "blur_sigma": [
+      0.45,
+      0.85,
+      1.25
+    ],
+    "noise_std": [
+      0.1,
+      0.2,
+      0.35
+    ]
+  },
+  "noise_seed": "4424+1000*severity, same corrupted images for all models",
+  "CNN_epochs": 25,
+  "software": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.15.0+cpu"
+  },
+  "limitations": [
+    "8x8 digits, not natural photographs",
+    "synthetic corruption, not camera-acquired",
+    "one train/test split and one CNN seed",
+    "no augmentation or pretrained models yet",
+    "raw-pixel SVM ablation explores preprocessing effects but does not isolate every kernel hyperparameter"
+  ]
+}

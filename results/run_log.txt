@@ -1,0 +1,39 @@
+Epoch  1/25 - train cross-entropy: 2.1029
+Epoch  5/25 - train cross-entropy: 0.1498
+Epoch 10/25 - train cross-entropy: 0.0548
+Epoch 15/25 - train cross-entropy: 0.0196
+Epoch 20/25 - train cross-entropy: 0.0205
+Epoch 25/25 - train cross-entropy: 0.0043
+HOG + linear SVM  clean L0 acc=0.981 f1=0.980
+Pixel RBF SVM     clean L0 acc=0.992 f1=0.992
+Tiny CNN          clean L0 acc=0.986 f1=0.986
+Pixel SVM (raw)   clean L0 acc=0.992 f1=0.992
+HOG + linear SVM  blur  L1 acc=0.981 f1=0.981
+Pixel RBF SVM     blur  L1 acc=0.631 f1=0.667
+Tiny CNN          blur  L1 acc=0.983 f1=0.983
+Pixel SVM (raw)   blur  L1 acc=0.992 f1=0.992
+HOG + linear SVM  blur  L2 acc=0.625 f1=0.612
+Pixel RBF SVM     blur  L2 acc=0.111 f1=0.039
+Tiny CNN          blur  L2 acc=0.950 f1=0.950
+Pixel SVM (raw)   blur  L2 acc=0.858 f1=0.862
+HOG + linear SVM  blur  L3 acc=0.214 f1=0.200
+Pixel RBF SVM     blur  L3 acc=0.100 f1=0.018
+Tiny CNN          blur  L3 acc=0.803 f1=0.806
+Pixel SVM (raw)   blur  L3 acc=0.603 f1=0.610
+HOG + linear SVM  noise L1 acc=0.942 f1=0.940
+Pixel RBF SVM     noise L1 acc=0.122 f1=0.061
+Tiny CNN          noise L1 acc=0.978 f1=0.978
+Pixel SVM (raw)   noise L1 acc=0.989 f1=0.989
+HOG + linear SVM  noise L2 acc=0.694 f1=0.674
+Pixel RBF SVM     noise L2 acc=0.106 f1=0.029
+Tiny CNN          noise L2 acc=0.928 f1=0.928
+Pixel SVM (raw)   noise L2 acc=0.961 f1=0.961
+HOG + linear SVM  noise L3 acc=0.353 f1=0.305
+Pixel RBF SVM     noise L3 acc=0.103 f1=0.024
+Tiny CNN          noise L3 acc=0.806 f1=0.797
+Pixel SVM (raw)   noise L3 acc=0.847 f1=0.848
+=== Summary ===
+HOG + linear SVM: clean=98.056%; blur_L3=21.389% (drop 76.7 pp); noise_L3=35.278% (drop 62.8 pp)
+Pixel RBF SVM: clean=99.167%; blur_L3=10.000% (drop 89.2 pp); noise_L3=10.278% (drop 88.9 pp)
+Tiny CNN: clean=98.611%; blur_L3=80.278% (drop 18.3 pp); noise_L3=80.556% (drop 18.1 pp)
+Pixel SVM (raw): clean=99.167%; blur_L3=60.278% (drop 38.9 pp); noise_L3=84.722% (drop 14.4 pp)
