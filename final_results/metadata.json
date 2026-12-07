@@ -1,0 +1,57 @@
+{
+  "dataset": "sklearn load_digits",
+  "total": 1797,
+  "pilot_test_excluded": 360,
+  "followup_pool": 1437,
+  "folds": 5,
+  "fold_seed": 1207,
+  "pilot_seed": 4424,
+  "cnn_seeds": [
+    4425,
+    4426,
+    4427,
+    4428,
+    4429
+  ],
+  "corruptions": {
+    "blur": [
+      0.45,
+      0.85,
+      1.25
+    ],
+    "noise": [
+      0.1,
+      0.2,
+      0.35
+    ],
+    "motion": [
+      3,
+      5,
+      7
+    ]
+  },
+  "noise_seed_rule": "4424+30000+100*severity",
+  "floor": 0.1,
+  "gamma_factors": [
+    0.1,
+    1,
+    10
+  ],
+  "cnn_epochs": 25,
+  "augmentation": "50% clean, 25% blur, 25% noise in expectation; no motion",
+  "cnn_parameters": 38282,
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1",
+  "torch": "2.15.0+cpu",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "threads": 2,
+  "limitations": [
+    "internal cross-validation, not external validation",
+    "fold SD descriptive; training sets overlap",
+    "synthetic 8x8 digit corruptions",
+    "gamma grid not tuned on evaluation folds",
+    "hardware-specific CPU batch latency"
+  ]
+}

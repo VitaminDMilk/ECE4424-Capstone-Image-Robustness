@@ -1,0 +1,16 @@
+{
+  "python": "3.11.18",
+  "torch": "2.15.0+cpu",
+  "evaluation_images": 1437,
+  "folds": 5,
+  "pilot_excluded": 360,
+  "notes": [
+    "Exploratory reuse of final folds, not independent confirmation.",
+    "Sign-reflected bounded perturbations, not Gaussian noise; matched L2 energy, not semantic impact.",
+    "12 lowest nonconstant SD and 12 highest SD pixels selected from fold training data.",
+    "New matched augmentation experiment, not replacement of original final experiment.",
+    "All augmented arms 25 epochs and 50% corruption in expectation; motion not in training.",
+    "Fold SD is descriptive, not a confidence interval.",
+    "Centroid probe is descriptive, not causal proof."
+  ]
+}
